@@ -1,1 +1,3 @@
-# nav92061.github.io
+# Curious Cutaway
+
+Home page and privacy policy for the Curious Cutaway YouTube channel.
